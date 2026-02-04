@@ -208,10 +208,9 @@ JSX Runner 特别适合以下场景：
 如果你有任何问题或建议，欢迎：
 
 - 提交 [Issue](../../issues)
-- 发送邮件：[your-email@example.com]
+- 发送邮件：[jingyu525@gmail.com]
+- 扫码关注公众号获取更多内容
+
+![扫码搜索](./扫码搜索.png)
 
 ---
-
-<div align="center">
-  用 ❤️ 制作
-</div>
